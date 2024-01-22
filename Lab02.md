@@ -14,6 +14,5 @@ In this lab we created an Active Directory Domain Server on our Windows 2019 Ser
 - continue through wizard and install
 
 
-
-
-
+## Domain vs. Local Administrator
+Local administrators have power within the singular windows OS, while Domain administrators have power over items within the AD domain
