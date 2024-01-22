@@ -38,3 +38,7 @@ Local administrators have power within the singular windows OS, while Domain adm
 - right click created user -> add to a group
 - type 'Domain Admins'
 
+
+## add workstation to domain
+- control panel -> system and security -> system -> change settings
+- change from workgroup to domain
