@@ -1,0 +1,8 @@
+In this lab we created an Active Directory Domain Server on our Windows 2019 Server
+
+
+## Installing the ADDS Role on Windows Server
+- go to Server manager
+- Manage -> Add Roles and Features
+- check `Active Directory Domain Services` and install dependencies as well
+- continue through wizard and install
