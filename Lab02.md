@@ -28,3 +28,13 @@ Local administrators have power within the singular windows OS, while Domain adm
 - DNS -> ad01-nathan.nathan.local -> right click Reverse Lookup Zones -> New Zone
 - enter Network ID (10.0.5.) when prompted
 - update PTR records on A records, refresh, and PTR records should appear in Reverse Lookup Zones
+
+
+## create a user in AD
+- server manager -> AD DS -> right click server -> Active Directory Users and Computers
+- nathan.local -> right click Users -> New -> User
+
+## add user to domain admin group
+- right click created user -> add to a group
+- type 'Domain Admins'
+
