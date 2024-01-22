@@ -1,7 +1,7 @@
 ## vSphere
 https://vcenter02.cyber.local
-vSphere Username: nathan.croce@cyber.local
-vSphere Password: cyber.local password
+<br>Username: nathan.croce@cyber.local
+<br>Password: cyber.local password
 
 
 ## fw01-SYS-255-01-nathan.croce - PfSense firewall
