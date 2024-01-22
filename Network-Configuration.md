@@ -17,6 +17,7 @@ IP Address: 10.0.17.104
 IP address: 10.0.5.100
 <br>Netmask: 255.255.255.0
 <br>Default Gateway: 10.0.5.2
+<br>DNS: 10.0.5.5
 <br>Network Adapter 1: LAN
 
 
