@@ -1,6 +1,10 @@
 In this lab we created an Active Directory Domain Server on our Windows 2019 Server
 
 
+## Domain vs. Local Administrator
+Local administrators have power within the singular windows OS, while Domain administrators have power over items within the AD domain
+
+
 ## Installing the ADDS Role on Windows Server
 - go to Server manager
 - Manage -> Add Roles and Features
@@ -14,5 +18,13 @@ In this lab we created an Active Directory Domain Server on our Windows 2019 Ser
 - continue through wizard and install
 
 
-## Domain vs. Local Administrator
-Local administrators have power within the singular windows OS, while Domain administrators have power over items within the AD domain
+## Create Forward Lookup DNS Records
+- go to DNS Manager
+- DNS -> ad01-nathan.nathan.local -> Forward Lookup Zones -> right click nathan.local -> New Host
+- PTR records will not work right now /bc there is no reverse lookup zone
+
+## Create Reverse Lookup DNS Records
+- go to DNS Manager
+- DNS -> ad01-nathan.nathan.local -> right click Reverse Lookup Zones -> New Zone
+- enter Network ID (10.0.5.) when prompted
+- update PTR records on A records, refresh, and PTR records should appear in Reverse Lookup Zones
