@@ -1,8 +1,8 @@
-In this lab we created an Active Directory Domain Server on our Windows 2019 Server
+In this lab, we created an Active Directory Domain Server on our Windows 2019 Server (10.0.5.5)
 
 
 ## Domain vs. Local Administrator
-Local administrators have power within the singular windows OS, while Domain administrators have power over items within the AD domain
+Local administrators have power within the singular Windows OS, while Domain administrators have power over items within the AD domain
 
 
 ## Installing the ADDS Role on Windows Server
@@ -32,13 +32,13 @@ Local administrators have power within the singular windows OS, while Domain adm
 
 ## create a user in AD
 - server manager -> AD DS -> right click server -> Active Directory Users and Computers
-- nathan.local -> right click Users -> New -> User
+- nathan.local -> right-click Users -> New -> User
 
-## add user to domain admin group
+## Add a user to the domain admin group
 - right click created user -> add to a group
 - type 'Domain Admins'
 
 
-## add workstation to domain
+## Add a computer to the domain
 - control panel -> system and security -> system -> change settings
 - change from workgroup to domain
