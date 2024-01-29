@@ -20,3 +20,7 @@ In this lab we set up the DHCP server in linux, but we haven't added any DHCP fu
 - `useradd nathan`
 - `passwd nathan`
 - `usermod -aG wheel nathan`
+
+## ipconfig DNS commands
+- `/flushdns`: clears DNS cache and forces the computer to regain all DNS entries from the DNS server
+- `/registerdns`: re-registers all domain names and IP addresses
