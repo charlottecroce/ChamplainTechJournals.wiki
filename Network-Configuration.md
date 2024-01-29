@@ -29,7 +29,7 @@ IP Address:  10.0.5.5
 <br>Network adapter 1: LAN
 
 
-dhcp01-nathan - DHCP server
+## dhcp01-nathan - DHCP server
 IP Address: 10.0.5.3
 <br>Netmask: 255.255.255.0
 <br>Gateway: 10.0.5.2
