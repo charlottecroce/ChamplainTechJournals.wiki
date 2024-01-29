@@ -1,1 +1,22 @@
-1
+In this lab we set up the DHCP server in linux, but we haven't added any DHCP functionality yet, just networking configurations and adding a user
+
+## steps
+- login as root
+- `nmtui`
+  - Edit a connection -> enter configs (remember to set search domain to nathan.local)
+  - Set system hostname: dhcp01-nathan
+- `systemctl restart network`
+- `exit`
+- login as root again
+- create privileged user
+
+
+## mntui
+- network manager TUI
+- used to set up network configuration
+
+
+## creating privileged user in Linux
+- `useradd nathan`
+- `passwd nathan`
+- `usermod -aG wheel nathan`
