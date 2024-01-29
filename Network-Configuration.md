@@ -24,8 +24,13 @@ IP address: 10.0.5.100
 ## ad01-nathan - Windows server
 IP Address:  10.0.5.5
 <br>Netmask: 255.255.255.0
-<br>Gateway 10.0.5.2
+<br>Gateway: 10.0.5.2
 <br>DNS 10.0.5.2
 <br>Network adapter 1: LAN
 
 
+dhcp-SYS-255-01-nathan.croce - DHCP server
+IP Address:  
+<br>Netmask: 255.255.255.0
+<br>Gateway:
+<br>Network adapter 1: LAN
