@@ -1,6 +1,6 @@
 In this lab we set up the DHCP server in linux, but we haven't added any DHCP functionality yet, just networking configurations and adding a user
 
-## steps
+## Network configuration steps
 - login as root
 - `nmtui`
   - Edit a connection -> enter configs (remember to set search domain to nathan.local)
@@ -8,7 +8,7 @@ In this lab we set up the DHCP server in linux, but we haven't added any DHCP fu
 - `systemctl restart network`
 - `exit`
 - login as root again
-- create privileged user
+- if not done already, create a privileged user so you're not always using root
 
 
 ## mntui
