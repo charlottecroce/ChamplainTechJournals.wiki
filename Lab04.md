@@ -20,3 +20,15 @@
 - `firewall-cmd --reload`
 - `firewall-cmd --list-all`
 
+### search for dhcp logs from wks01-nathan
+`sudo cat /var/log/messages | grep wks01-nathan`
+
+
+### release dhcp
+`ipconfig /release`
+
+### renew dhcp
+`ipconfig /renew`
+
+### filtering dhcp messages in wireshark
+`udp.port==67`
