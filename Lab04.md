@@ -1,3 +1,5 @@
+this week we configured dhcp01-nathan to run the dhcp server. now wks01 uses dhcp rather than static IP assignment
+
 ## dhcp configuration
 - connect to dhcp01-nathan via puTTY
 - `sudo yum install dhcp`
@@ -32,3 +34,10 @@
 
 ### filtering dhcp messages in wireshark
 `udp.port==67`
+
+
+## disable root access via ssh
+- `nano /etc/ssh/sshd_config`
+- change `PermitRootLogin` from yes to no and uncomment
+- `systemctl restart sshd`
+
