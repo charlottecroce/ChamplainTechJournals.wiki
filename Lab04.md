@@ -41,3 +41,32 @@ this week we configured dhcp01-nathan to run the dhcp server. now wks01 uses dhc
 - change `PermitRootLogin` from yes to no and uncomment
 - `systemctl restart sshd`
 
+# File Permissions
+
+### how to create a group
+`groupadd [groupname]`
+
+### how to add a user to a group
+`usermod -aG [groupname] [username]`
+
+### how to change the owner of a file
+`chown filename [username]`
+
+### how to change the group of file
+`chgrp filename [groupname]`
+
+## Changing file permissions
+### Method 1: using bit values
+- Read: 4
+- Write: 2
+- Execute: 1
+Add up the numbers to set permissions for each accessor (owner/group/everyone else)
+
+example: `chmod 640 file.txt` give read/write to owners, read to group members, and no access to everyone else
+
+### Method 2: adding/removing file permissions individually
+- `chmod u+/-(r/w/x) [filename]` - users (owner)
+- `chmod g+/-(r/w/x) [filename]` - group
+- `chmod o+/-(r/w/x) [filename]` - others (everyone else)
+
+example: `chmod g+w file.txt` gives write permissions to the group of `file.txt`
