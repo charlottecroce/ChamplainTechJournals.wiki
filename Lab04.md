@@ -4,6 +4,9 @@ this week we configured dhcp01-nathan to run the dhcp server. now wks01 uses dhc
 - connect to dhcp01-nathan via puTTY
 - `sudo yum install dhcp`
 - configure `/etc/dhcp/dhcpd.conf` file
+
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/4d235432-357a-48d8-9241-dca6a70874b5)
+
 - start&enable dhcp
 - configure dhcp on firewall
 - configure wks01-nathan to use DHCP instead of static IP
