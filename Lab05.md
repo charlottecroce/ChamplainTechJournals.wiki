@@ -26,3 +26,7 @@ This week we created organizational units and group policy on our AD server
 ### remove the recycling bin
 
 ![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/00b26c07-2662-47d1-a39f-aea911f668a3)
+
+## Useful commands
+`gpresult /r` - shows a summary of group policy on a workstation
+<br>`gpupdate /force` - forces a group policy update
