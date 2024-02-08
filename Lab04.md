@@ -39,7 +39,7 @@ this week we configured dhcp01-nathan to run the dhcp server. now wks01 uses dhc
 `udp.port==67`
 
 
-## disable root access via ssh
+## Disable root access via ssh
 - `nano /etc/ssh/sshd_config`
 - change `PermitRootLogin` from yes to no and uncomment
 - `systemctl restart sshd`
