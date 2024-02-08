@@ -27,6 +27,18 @@ This week we created organizational units and group policy on our AD server
 
 ![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/00b26c07-2662-47d1-a39f-aea911f668a3)
 
+
+### disable last login
+- create a GPO under SYS255/Computers
+- aplly security filtering to only domain computers
+- rc DisableLastLogin -> Edit
+
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/6bdac006-5ab7-4cf8-b523-11860a85e377)
+
+
+
+
 ## Useful commands
 `gpresult /r` - shows a summary of group policy on a workstation
+<br>`gpresult /scope computer /r` - shows a summary of computer-specific group policy
 <br>`gpupdate /force` - forces a group policy update
