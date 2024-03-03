@@ -38,7 +38,7 @@ IP Address: 10.0.5.4
 
 
 ## fs01-nathan - file server
-IP Address: 10.0.5.4
+IP Address: 10.0.5.8
 <br>Netmask: 255.255.255.0
 <br>Gateway: 10.0.5.2
 <br>DNS 10.0.5.6
