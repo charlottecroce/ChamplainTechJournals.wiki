@@ -14,3 +14,5 @@
 - install
 - add fs01 to all servers
 
+## Use RSAT to add to FS01 and create a Sales Users share
+- 
