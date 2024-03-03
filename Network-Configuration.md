@@ -17,12 +17,12 @@ IP Address: 10.0.17.104
 IP address: 10.0.5.100
 <br>Netmask: 255.255.255.0
 <br>Default Gateway: 10.0.5.2
-<br>DNS: 10.0.5.5
+<br>DNS: 10.0.5.6
 <br>Network Adapter 1: LAN
 
 
 ## ad01-nathan - Windows server
-IP Address:  10.0.5.5
+IP Address:  10.0.5.6
 <br>Netmask: 255.255.255.0
 <br>Gateway: 10.0.5.2
 <br>DNS 10.0.5.2
@@ -30,8 +30,16 @@ IP Address:  10.0.5.5
 
 
 ## dhcp01-nathan - DHCP server
-IP Address: 10.0.5.3
+IP Address: 10.0.5.4
 <br>Netmask: 255.255.255.0
 <br>Gateway: 10.0.5.2
-<br>DNS 10.0.5.5
+<br>DNS 10.0.5.6
+<br>Network adapter 1: LAN
+
+
+## fs01-nathan - file server
+IP Address: 10.0.5.4
+<br>Netmask: 255.255.255.0
+<br>Gateway: 10.0.5.2
+<br>DNS 10.0.5.6
 <br>Network adapter 1: LAN
