@@ -34,8 +34,16 @@
 
 ![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/e44fc017-9960-4282-9772-5926c9c34c0d)
 
-
-
 ## map network share to drive letter
-- on ad02 - group policy management
-- 
+- on ad02 - group policy management -... - SYS255 - groups - Create GPO and link it here (named 'mapped drive')
+- edit GPO
+- User Configuration -> Preferences -> Windows Settings -> Drive Mappings - rc Drive Maps - new - mapped drive
+
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/bd841f6f-d3c4-4824-80f0-889e9d89f2c3)
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/dd8df225-f217-4d95-9e09-7ad27645ab38)
+
+- common tab - targeting 
+- new item - organization unit
+
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/5d9680e0-f5f0-45ff-8d3e-2ca78a0f796c)
+
