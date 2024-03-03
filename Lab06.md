@@ -36,6 +36,7 @@
 
 ## mapping network share to drive letter
 - on ad02 - group policy management - ... - SYS255 - groups - Create GPO and link it here (I name it 'Mapped Drive')
+- check enforced on the GPO (not shown in ss below)
 
 ![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/c41c4ff7-9c7e-48e3-8531-3cc93e995dd7)
 
@@ -50,3 +51,4 @@
 
 ![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/5d9680e0-f5f0-45ff-8d3e-2ca78a0f796c)
 
+![image](https://github.com/nathancroce/TechJournalsSYS-255/assets/90940521/a45b642b-a8bc-449c-9a19-91d140e3e041)
