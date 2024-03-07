@@ -45,3 +45,8 @@ IP Address: 10.0.5.8
 <br>Network adapter 1: LAN
 
 ## web01-nathan - web server
+IP Address: 10.0.5.10
+<br>Netmask: 255.255.255.0
+<br>Gateway: 10.0.5.2
+<br>DNS 10.0.5.6
+<br>Network adapter 1: LAN
