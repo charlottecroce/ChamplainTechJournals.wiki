@@ -25,3 +25,6 @@
 
 # Linux Domain Join
 - `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+- `sudo realm join --user=nathan.croce-adm@nathan.local nathan.local`
+- `realm list`
+
