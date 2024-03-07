@@ -23,6 +23,5 @@
 - add _index.php_ file to `/var/www/html/`
 
 
-
-
-
+# Linux Domain Join
+- `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
